@@ -1,5 +1,7 @@
 # Overview
-TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
+Raspberry Pi PIco with MAX7219 8x8 Dot Matrix Scrolling Display.
+
+<img width="938" height="566" alt="image" src="https://github.com/user-attachments/assets/1ecb26d7-9b0f-4926-b9e7-9273b14f8bfa" />
 
 # Target Build System
 The target build system for the project is Buildroot.
@@ -8,11 +10,12 @@ https://buildroot.org/
 # Hardware Platform
 [Raspberry-Pi](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Hints).
 
-Using the Raspberry Pi 4
+Using the Raspberry Pi Pico
 
 
 # Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+Referenced the AUTODESK Instructables.
+https://www.instructables.com/Raspberry-Pi-Pico-MAX7219-8x8-Dot-Matrix-Scrolling/
 
 # Previously Discussed Content
 TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
